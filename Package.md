@@ -1,5 +1,5 @@
 # Nagłówek klasy Package
-    W sumie ma 64 bajty, 24B na naglowek, a 40B na informację użytkową.
+    W sumie ma 64 bajty, 24B na nagłówek, a 40B na informację użytkową.
 ## Nagłówek:
 ### port
 2B, indeksy od 0 do 1
