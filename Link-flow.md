@@ -23,3 +23,14 @@ Zatem na naszym łączu przy modulacji QAM i takim paśmie mamy prędkość bito
 `Gamma < N`, zatem `Rb = Gamma * B`.
 
 `Rb = 1*4kHz = 4kb/s`.
+
+***
+# Założenia projektowe
+
+Routery będą korzystały z tzw. __superchannell__, czyli grupy podnośnych długości fali. Dla uproszczenia obliczeń będziemy operować na częstotliwościach. 
+
+Dla potrzeb projektu przyjmujemy domyślne wartości dla każdego łącza światłowodowego:
+* Wydajność widmowa = 8 bit/s/Hz
+* __superchannel__ ma pasmo 800 GHz
+* __superchannel__ podzielony jest na kwanty o wielkości 12,5 GHz.
+* Modulacje o wartościowościach: (`M`) 2, 4, 8, 16 (`N` = 1,2,3,4)
