@@ -6,6 +6,7 @@
 Dane:
 * Dostępne pasmo `B=4kHz`
 * Modulacja QAM
+
 Jaka jest maksymalna przepływność bitowa w tym łączu z tą modulacją? (`Rb = ?`)
 
 Modulacja QAM ma `M = 4`, czyli `N = log2(M) = 2`. `Gamma =< N`, a my przyjmujemy najlepszą możliwość, gdy `Gamma = N`.
