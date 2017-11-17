@@ -40,4 +40,4 @@ Routery będą używać modulacji o wartościowościach: (`M`) 2, 4, 8, 16 (`N` 
 Częstotliwość zawarta w nagłówku to początek przedziału zajmowanego pasma, a więc mieści się ono w ramach `[f, f + B]`. Ta "częstotliwość" to tak naprawdę odchylenie od częstotliwości odpowiadającej długości fali = 1550 nm (około 193 000 GHz), więc będzie zawierała się w ramach od 0 do 787,5 GHz. W nagłówku umieścimy **indeks** tej częstotliwości w tablicy {12,5; 25; 37,5 ... ; 787,5} [GHz].
 
 ### Pasmo
-Pasmo to wielokrotność 12,5 GHz. `B = n * 12,5 GHz`. W nagłówku podajemy liczbę n (od 1 do 64).
+Pasmo to wielokrotność 12,5 GHz. `B = n * 12,5 GHz`. W nagłówku podajemy, **jaka to wielokrotność** 12,5GHz (od 1 do 64).
