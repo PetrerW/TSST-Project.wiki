@@ -13,3 +13,5 @@ Modulacja QAM ma `M = 4`, czyli `N = log2(M) = 2`. `Gamma =< N`, a my przyjmujem
 `N = Gamma = Rb/B`, stąd `Rb = N*B`.
 
 `Rb = 2*4kHz = 8kb/s`.
+
+Zatem na naszym łączu przy modulacji QAM i takim paśmie mamy prędkość bitową **8kb/s**.
