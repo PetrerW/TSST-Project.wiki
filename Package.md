@@ -36,4 +36,5 @@ Mówi, z jaką prędkością bitową pakiet przepływa przez łącze. Gdy warto�
 Chmura ma do niego zaglądać. Określa jednoznacznie, jaki to pakiet.
 
 ## Informacja uzyteczna (domyslnie):
-Tekst+timestamp. Tutaj również ląduje wiadomość od i do NMSa.
+40B, indeksy od 24 do 63.
+Jakaś wiadomość, określona w konstruktorze lub przez użytkownika. Tutaj również ląduje wiadomość od i do NMSa.
