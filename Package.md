@@ -20,8 +20,20 @@ Liczba typu short, ponieważ jest to numer wielokrotności 12.5GHz, która jest 
 To liczba wielokrotności 12.5 GHz, która jest kwantem podziału tzw. __superkanału__ na mniejsze pasma w elastycznej sieci optycznej. [Więcej informacji](https://github.com/PetrerW/TSST-Project/wiki/Link-flow#za%C5%82o%C5%BCenia-projektowe)
 ### Długość informacji użytkowej
 2B, indeksy od 16 do 17
-### zarezerwowane
-6B, indeksy od 18 do 23 - zarezerwowane na ewentualne przyszłe rzeczy. Np. nr pakietu, gdy dzielimy pakiet.
+### Wydajność modulacji
+2B, indeksy od 18 do 19.
+
+Mówi, ile bitów jest kodowanych przez jeden symbol.
+
+### Prędkość bitowa
+2B, indeksy od 20 do 21.
+
+Mówi, z jaką prędkością bitową pakiet przepływa przez łącze.
+
+### Identyfikator pakietu
+2B, indeksy od 22 do 23.
+
+Chmura ma do niego zaglądać. Określa jednoznacznie, jaki to pakiet.
 
 ## Informacja uzyteczna (domyslnie):
 Tekst+timestamp. Tutaj również ląduje wiadomość od i do NMSa.
