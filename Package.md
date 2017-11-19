@@ -28,7 +28,7 @@ Mówi, ile bitów jest kodowanych przez jeden symbol.
 ### Prędkość bitowa
 2B, indeksy od 20 do 21.
 
-Mówi, z jaką prędkością bitową pakiet przepływa przez łącze.
+Mówi, z jaką prędkością bitową pakiet przepływa przez łącze. Gdy wartość zmiennej ```bitRate = n```, to odzwierciedla prędkość bitową ```n*12,5Gb/s```.
 
 ### Identyfikator pakietu
 2B, indeksy od 22 do 23.
