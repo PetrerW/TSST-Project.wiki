@@ -1,5 +1,5 @@
 # Nagłówek klasy Package
-    W sumie ma 64 bajty, 24B na nagłówek, a 40B na informację użytkową.
+    W sumie ma 64 bajty, 26B na nagłówek, a 38B na informację użytkową.
 ## Nagłówek:
 ### port
 2B, indeksy od 0 do 1
@@ -35,6 +35,11 @@ Mówi, z jaką prędkością bitową pakiet przepływa przez łącze. Gdy warto�
 
 Chmura ma do niego zaglądać. Określa jednoznacznie, jaki to pakiet.
 
+### Liczba pakietów w sekwencji
+2B, indeksy od 24 do 25
+
+Dzieląc duży pakiet na małe, wpisujemy, ile jest tych małych.
+
 ## Informacja uzyteczna (domyslnie):
-40B, indeksy od 24 do 63.
+38B, indeksy od 26 do 63.
 Jakaś wiadomość, określona w konstruktorze lub przez użytkownika. Tutaj również ląduje wiadomość od i do NMSa.
