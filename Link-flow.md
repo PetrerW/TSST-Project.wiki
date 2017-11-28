@@ -34,7 +34,7 @@ Dla potrzeb projektu przyjmujemy domyślne wartości dla każdego łącza świat
 * __superchannel__ ma całkowite pasmo 800 GHz (64x12,5 GHz)
 * __superchannel__ podzielony jest na kwanty o wielkości 12,5 GHz.
 
-Routery będą używać modulacji o wartościowościach: (`M`) 2, 4, 8, 16 (`N` = 1, 2, 3, 4).
+Routery będą używać modulacji o wartościowościach: (`M`) 2, 4, 8, 16, 32, 64, 128, 256 (`N` = 1, 2, 3, 4, 5, 6, 7, 8).
 
 ### Lambda (częstotliwość)
 Częstotliwość zawarta w nagłówku to początek przedziału zajmowanego pasma, a więc mieści się ono w ramach `[f, f + B]`. Ta "częstotliwość" to tak naprawdę odchylenie od częstotliwości odpowiadającej długości fali = 1550 nm (około 193 000 GHz), więc będzie zawierała się w ramach od 0 do 787,5 GHz. W nagłówku umieścimy **indeks** tej częstotliwości w tablicy {12,5; 25; 37,5 ... ; 787,5} [GHz].
