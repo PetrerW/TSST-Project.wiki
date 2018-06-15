@@ -1,5 +1,5 @@
 # Kolejność uruchamiania komponentów
-
+![Topologia](https://github.com/PetrerW/TSST-Project/blob/master/Topologia.PNG)
 Uruchamiamy programy ze ścieżki `<projekt>\bin\Debug`, gdzie `<projekt>` to nazwa projektu z Visual Studio, np. `ClientNode`.
 ## 1. CableCloud
 Po prostu włączyć program `CableCloud.exe`.
